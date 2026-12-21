@@ -1,0 +1,74 @@
+{
+ "updated": "2026-12-21",
+ "total": 8767,
+ "files": {
+  "전국": {
+   "file": "national.json",
+   "count": 1070
+  },
+  "서울": {
+   "file": "region-서울.json",
+   "count": 909
+  },
+  "부산": {
+   "file": "region-부산.json",
+   "count": 316
+  },
+  "대구": {
+   "file": "region-대구.json",
+   "count": 241
+  },
+  "인천": {
+   "file": "region-인천.json",
+   "count": 311
+  },
+  "전남광주": {
+   "file": "region-전남광주.json",
+   "count": 922
+  },
+  "대전": {
+   "file": "region-대전.json",
+   "count": 122
+  },
+  "울산": {
+   "file": "region-울산.json",
+   "count": 193
+  },
+  "경기": {
+   "file": "region-경기.json",
+   "count": 954
+  },
+  "강원": {
+   "file": "region-강원.json",
+   "count": 493
+  },
+  "충북": {
+   "file": "region-충북.json",
+   "count": 469
+  },
+  "충남": {
+   "file": "region-충남.json",
+   "count": 664
+  },
+  "전북": {
+   "file": "region-전북.json",
+   "count": 600
+  },
+  "경북": {
+   "file": "region-경북.json",
+   "count": 691
+  },
+  "경남": {
+   "file": "region-경남.json",
+   "count": 601
+  },
+  "세종": {
+   "file": "region-세종.json",
+   "count": 59
+  },
+  "제주": {
+   "file": "region-제주.json",
+   "count": 152
+  }
+ }
+}
